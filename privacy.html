@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy · Overthink</title>
+<meta name="theme-color" content="#0A0A0B">
+<link rel="stylesheet" href="_styles.css">
+</head>
+<body>
+<main class="wrap">
+<nav class="nav">
+  <a href="./">Home</a>
+  <a href="support.html">Support</a>
+  <a href="privacy.html" class="active">Privacy</a>
+  <a href="terms.html">Terms</a>
+</nav>
+
+<div class="eyebrow">Legal</div>
+<h1>Privacy Policy</h1>
+<p class="lede">Last updated: May 2026</p>
+
+<div class="card">
+<h2>Summary</h2>
+<p>Overthink stores the text you choose to untangle, the AI-generated breakdown of that text, your email, and your mood check-ins. We do not sell your data. We do not use it to train AI models. We do not collect anything we do not need to operate the product.</p>
+
+<h2>Information we collect</h2>
+<p><strong>Account.</strong> When you sign up we store your email address and a securely hashed password (via Supabase Auth).</p>
+<p><strong>Content you create.</strong> Every breakdown you choose to save and the mood check-ins you attach to it. Each entry is stored under your account and is protected by row-level access controls so only you can read it.</p>
+<p><strong>Device-only preferences.</strong> Whether you've completed onboarding, your haptics setting, and your reminder schedule.</p>
+<p><strong>What we do not collect.</strong> Contacts, location, advertising identifiers, precise device identifiers, browsing history, or biometric data.</p>
+
+<h2>What we send to third parties</h2>
+<p>When you tap "Untangle it" the text you wrote is sent to OpenAI through our backend Edge Function so the model can generate a breakdown. OpenAI processes the text according to its API data usage policy and does not use it to train future models. We do not send your email, account id, or any other identifier with the request.</p>
+<p>When crisis-related language is detected on-device, the text is NOT sent to OpenAI and is NOT saved. We do not log or retain anything about that event other than that the safety screen was shown.</p>
+
+<h2>Where your data lives</h2>
+<p>Your account and content are stored with Supabase. Row Level Security policies guarantee that no other user can read, modify, or delete your rows.</p>
+
+<h2>Your controls</h2>
+<p>You can delete an individual breakdown from the History or Results screen at any time. You can clear all of your data, or fully delete your account, from Settings. You can export everything we have about you as JSON from Settings → Export my data.</p>
+
+<h2>Children</h2>
+<p>Overthink is not intended for users under 17. We do not knowingly collect data from children. If you believe a child has created an account, please contact us and we will remove the account and its data.</p>
+
+<h2>Changes to this policy</h2>
+<p>If we make material changes we will note the new effective date at the top of this page and surface the change in-app. Your continued use after a change indicates acceptance.</p>
+
+<h2>Contact</h2>
+<p>Questions, complaints, or deletion requests: <a href="mailto:hello@overthink.app">hello@overthink.app</a>.</p>
+</div>
+
+<div class="footer">Overthink · Updated May 2026 · Contact: <a href="mailto:hello@overthink.app">hello@overthink.app</a></div>
+</main>
+</body>
+</html>
